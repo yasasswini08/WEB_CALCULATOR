@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Web Calculator Playground</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app-container">
+    <div class="top-bar">
+        <div>
+            <h1 class="main-title">Web Calculator Playground</h1>
+            <p class="subtitle">Left lo smart editor, right lo Web Calculator 🚀</p>
+        </div>
+        <button id="theme-toggle-btn" class="theme-toggle-btn">
+            Switch to Light Theme
+        </button>
+    </div>
+
+    <div class="main-layout">
+        <!-- Left: Editor -->
+        <section class="editor-section">
+            <div class="editor-header">
+                <span>Editor</span>
+                <div class="editor-header-actions">
+                    <button id="download-txt-btn" class="editor-small-btn">
+                        Download .txt
+                    </button>
+                    <button id="total-bill-btn" class="editor-total-btn">
+                        Total Bill
+                    </button>
+                    <button id="editor-history-btn" class="editor-history-btn">
+                        History
+                    </button>
+                </div>
+            </div>
+
+            <textarea
+                class="editor-area"
+                placeholder="Add your list and calculations below:
+Example:
+Product A – 10*100
+Product B – 20*300
+Product C – 30*300
+Total Bill –"
+            ></textarea>
+
+            <!-- Latest detected expression & Evaluate -->
+            <div id="editor-results" class="editor-results">
+                <!-- latest expression row appears here -->
+            </div>
+
+            <!-- Editor History panel -->
+            <div id="editor-history-panel" class="editor-history-panel hidden">
+                <div class="editor-history-header">
+                    <span>Editor History</span>
+                    <button id="clear-editor-history" class="editor-history-clear-btn">
+                        Clear
+                    </button>
+                </div>
+                <div id="editor-history-list" class="editor-history-list">
+                    <!-- past editor calculations appear here -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Right: Calculator area -->
+        <section class="right-section">
+            <!-- Button to open/close calculator -->
+            <button id="open-calculator-btn" class="open-calc-btn">
+                Open Web Calculator
+            </button>
+
+            <!-- Calculator wrapper (initially hidden) -->
+            <div id="calculator-wrapper" class="calculator-wrapper hidden">
+                <div class="calculator-header">
+                    <span>Web Calculator</span>
+                    <button id="history-btn" class="history-toggle-btn">
+                        History
+                    </button>
+                </div>
+
+                <!-- Calculator UI -->
+                <div class="calculator">
+                    <div class="display-wrapper">
+                        <div id="prev-expression" class="prev-expression"></div>
+                        <input type="text" id="display" class="display" readonly>
+                    </div>
+
+                    <div class="buttons">
+                        <button class="btn btn-func" data-action="clear">C</button>
+                        <button class="btn btn-func" data-action="backspace">⌫</button>
+                        <button class="btn btn-op" data-value="/">÷</button>
+                        <button class="btn btn-op" data-value="*">×</button>
+
+                        <button class="btn" data-value="7">7</button>
+                        <button class="btn" data-value="8">8</button>
+                        <button class="btn" data-value="9">9</button>
+                        <button class="btn btn-op" data-value="-">−</button>
+
+                        <button class="btn" data-value="4">4</button>
+                        <button class="btn" data-value="5">5</button>
+                        <button class="btn" data-value="6">6</button>
+                        <button class="btn btn-op" data-value="+">+</button>
+
+                        <button class="btn" data-value="1">1</button>
+                        <button class="btn" data-value="2">2</button>
+                        <button class="btn" data-value="3">3</button>
+                        <button class="btn btn-func" data-action="percent">%</button>
+
+                        <button class="btn btn-zero" data-value="0">0</button>
+                        <button class="btn" data-value=".">.</button>
+                        <button class="btn btn-equal" data-action="equal">=</button>
+                    </div>
+                </div>
+
+                <!-- Calculator History panel -->
+                <div id="history-panel" class="history-panel hidden">
+                    <div class="history-header">
+                        <span>History</span>
+                        <button id="clear-history" class="history-clear-btn">Clear</button>
+                    </div>
+                    <div id="history-list" class="history-list">
+                        <!-- history items appear here -->
+                    </div>
+                </div>
+            </div>
+
+          <p class="footer">
+    Built by <strong>Yasasswini Idimukkala</strong> | Java Full Stack Aspirant 💻
+</p>
+
+<div class="footer-links">
+    <div class="footer-section">
+        <strong class="footer-label">Find me on:</strong>
+        <a href="http://www.linkedin.com/in/yasasswini-idimukkala-749754367" target="_blank">
+            🔗LinkedIn
+        </a>
+    </div>
+
+    <div class="footer-section">
+    <strong class="footer-label">Reach me at:</strong><br>
+    📧 <a href="mailto:yasasswini.idimukkala.8@gmail.com">
+        yasasswini.idimukkala.8@gmail.com
+    </a>
+</div>
+</div>
+        </section>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
